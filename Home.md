@@ -1,0 +1,1 @@
+Cronus is an advanced plugin library. Cronus does the hard work for you, reducing the number of lines you need to write. Simply add Cronus as a Maven dependency to get started!
